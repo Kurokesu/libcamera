@@ -1,3 +1,10 @@
+libcamera (1:0.8.0+rpt20261104+krks4-1) trixie; urgency=medium
+
+  * IMX908: Add camera helper, sensor properties and uncalibrated tuning
+    for Pi 4 and Pi 5.
+
+ -- Danius Kalvaitis <danius@kurokesu.com>  Fri, 04 Dec 2026 20:58:22 +0200
+
 libcamera (1:0.8.0+rpt20261104+krks3-1) trixie; urgency=medium
 
   * IMX462: Add mono tuning files for Pi 4 and Pi 5, derived from colour

@@ -17,6 +17,7 @@ rpi_ipa_cam_helper_sources = files([
     'cam_helper_imx585.cpp',
     'cam_helper_imx708.cpp',
     'cam_helper_imx900.cpp',
+    'cam_helper_imx908.cpp',
     'cam_helper_mira220.cpp',
     'cam_helper_os08e10.cpp',
     'cam_helper_ov64a40.cpp',

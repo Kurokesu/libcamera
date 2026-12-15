@@ -1,3 +1,9 @@
+libcamera (1:0.8.0+rpt20261104+krks5-1) trixie; urgency=medium
+
+  * IMX908: Replace uncalibrated tuning with CTT calibration for VC4 and PiSP.
+
+ -- Danius Kalvaitis <danius@kurokesu.com>  Tue, 15 Dec 2026 09:40:13 +0200
+
 libcamera (1:0.8.0+rpt20261104+krks4-1) trixie; urgency=medium
 
   * IMX908: Add camera helper, sensor properties and uncalibrated tuning

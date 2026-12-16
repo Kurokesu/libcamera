@@ -30,6 +30,7 @@ conf_files = files([
     'imx708_noir.json',
     'imx708_wide.json',
     'imx708_wide_noir.json',
+    'imx832.json',
     'imx900.json',
     'imx900_mono.json',
     'imx908.json',

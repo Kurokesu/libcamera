@@ -1,3 +1,9 @@
+libcamera (1:0.8.0+rpt20261104+krks6-1) trixie; urgency=medium
+
+  * IMX832: Add Raspberry Pi tuning files for VC4 and PiSP.
+
+ -- Danius Kalvaitis <danius@kurokesu.com>  Wed, 16 Dec 2026 15:50:59 +0200
+
 libcamera (1:0.8.0+rpt20261104+krks5-1) trixie; urgency=medium
 
   * IMX908: Replace uncalibrated tuning with CTT calibration for VC4 and PiSP.
